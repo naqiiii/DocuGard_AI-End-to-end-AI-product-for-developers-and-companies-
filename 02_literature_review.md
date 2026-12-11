@@ -292,17 +292,3 @@ This architecture is a proposed direction based on the initial review. It is not
 ---
 
 **Status:** Initial comparison. Detailed paper-level analysis, dataset suitability assessment, and product feature verification remain pending.
-
-
-
-flowchart TD
-    A["Research Papers"] --> D["Literature Analysis"]
-    B["Open-Source Projects"] --> D
-    C["Commercial Products"] --> E["Existing Solutions Analysis"]
-
-    D --> F["Compare Methods and Limitations"]
-    E --> F
-
-    F --> G["Identify Potential Opportunities"]
-    G --> H["Research Gap Hypothesis"]
-    H --> I["Technical Design Decisions"]
