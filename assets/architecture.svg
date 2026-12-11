@@ -1,0 +1,55 @@
+<svg viewBox="0 0 1000 395" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="DocuGuard AI architecture: user interface, backend API and document processing feed an AI and validation layer, which feeds the verification layer that produces the report">
+  <defs>
+    <path id="a1" d="M200,53 L270,53"/>
+    <path id="a2" d="M440,53 L510,53"/>
+    <path id="a3" d="M605,76 L605,106 L50,106 L50,208 L80,208"/>
+    <path id="a4" d="M605,76 L605,106 L50,106 L50,318 L80,318"/>
+    <path id="a5" d="M280,208 L360,208"/>
+    <path id="a6" d="M560,208 L780,208"/>
+    <path id="a7" d="M280,318 C520,318 660,226 780,226"/>
+    <path id="a8" d="M870,231 L870,295"/>
+    <style>
+      .flow { fill: none; stroke: #94a3b8; stroke-width: 2; stroke-dasharray: 6 6; animation: dash 1.2s linear infinite; }
+      @keyframes dash { to { stroke-dashoffset: -24; } }
+      .lbl { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 600; fill: #ffffff; text-anchor: middle; }
+      .tag { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 11px; letter-spacing: 1px; text-anchor: middle; }
+      .layer { fill: none; stroke-width: 1.5; stroke-dasharray: 3 5; animation: dash 3s linear infinite; }
+    </style>
+  </defs>
+
+  <!-- layer containers -->
+  <rect class="layer" x="20" y="125" width="700" height="245" rx="14" stroke="#7c3aed"/>
+  <rect class="layer" x="750" y="125" width="240" height="245" rx="14" stroke="#d97706"/>
+  <text class="tag" x="620" y="148" fill="#7c3aed">AI AND VALIDATION LAYER</text>
+  <text class="tag" x="870" y="148" fill="#d97706">VERIFICATION LAYER</text>
+
+  <!-- connectors -->
+  <use href="#a1" class="flow"/><use href="#a2" class="flow"/><use href="#a3" class="flow"/><use href="#a4" class="flow"/>
+  <use href="#a5" class="flow"/><use href="#a6" class="flow"/><use href="#a7" class="flow"/><use href="#a8" class="flow"/>
+
+  <!-- top row -->
+  <rect x="30" y="30" width="170" height="46" rx="10" fill="#2563eb"/><text class="lbl" x="115" y="58">User Interface</text>
+  <rect x="270" y="30" width="170" height="46" rx="10" fill="#2563eb"/><text class="lbl" x="355" y="58">Backend API</text>
+  <rect x="510" y="30" width="190" height="46" rx="10" fill="#2563eb"/><text class="lbl" x="605" y="58">Document Processing</text>
+
+  <!-- AI layer -->
+  <rect x="80" y="185" width="200" height="46" rx="10" fill="#7c3aed"/><text class="lbl" x="180" y="213">Information Extraction</text>
+  <rect x="360" y="185" width="200" height="46" rx="10" fill="#16a34a"/><text class="lbl" x="460" y="213">Financial Validation</text>
+  <rect x="80" y="295" width="200" height="46" rx="10" fill="#7c3aed"/><text class="lbl" x="180" y="323">Visual Screening</text>
+
+  <!-- verification layer -->
+  <rect x="780" y="185" width="180" height="46" rx="10" fill="#d97706"/><text class="lbl" x="870" y="213">Findings Integration</text>
+  <rect x="780" y="295" width="180" height="46" rx="10" fill="#d97706"/><text class="lbl" x="870" y="323">Report Generation</text>
+
+  <!-- moving dots -->
+  <g fill="#f8fafc" stroke="#475569" stroke-width="1">
+    <circle r="4"><animateMotion dur="1.2s" repeatCount="indefinite" begin="0s"><mpath href="#a1"/></animateMotion></circle>
+    <circle r="4"><animateMotion dur="1.2s" repeatCount="indefinite" begin="0.5s"><mpath href="#a2"/></animateMotion></circle>
+    <circle r="4"><animateMotion dur="3s" repeatCount="indefinite" begin="1s"><mpath href="#a3"/></animateMotion></circle>
+    <circle r="4"><animateMotion dur="3.6s" repeatCount="indefinite" begin="1s"><mpath href="#a4"/></animateMotion></circle>
+    <circle r="4"><animateMotion dur="1.2s" repeatCount="indefinite" begin="2.2s"><mpath href="#a5"/></animateMotion></circle>
+    <circle r="4"><animateMotion dur="1.8s" repeatCount="indefinite" begin="3s"><mpath href="#a6"/></animateMotion></circle>
+    <circle r="4"><animateMotion dur="3s" repeatCount="indefinite" begin="3.2s"><mpath href="#a7"/></animateMotion></circle>
+    <circle r="4"><animateMotion dur="1.2s" repeatCount="indefinite" begin="4.5s"><mpath href="#a8"/></animateMotion></circle>
+  </g>
+</svg>
