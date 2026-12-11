@@ -112,38 +112,9 @@ DocuGuard AI explores how existing AI/ML research and deterministic validation c
 
 ## Architecture
 
-```mermaid
-flowchart TB
-    A["User Interface"] --> B["Backend API"]
-    B --> C["Document Processing"]
-
-    C --> D["Information Extraction"]
-    C --> E["Visual Screening"]
-
-    D --> F["Financial Validation"]
-    F --> G["Findings Integration"]
-    E --> G
-
-    G --> H["Report Generation"]
-
-    subgraph AI["AI and Validation Layer"]
-        D
-        E
-        F
-    end
-
-    subgraph Output["Verification Layer"]
-        G
-        H
-    end
-
-    classDef ui fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
-    classDef ai fill:#ede9fe,stroke:#7c3aed,color:#4c1d95
-    classDef out fill:#fef3c7,stroke:#d97706,color:#78350f
-    class A,B,C ui
-    class D,E,F ai
-    class G,H out
-```
+<p align="center">
+  <img src="assets/architecture.svg" alt="Animated DocuGuard AI architecture" width="100%" />
+</p>
 
 The proposed system keeps document processing, AI inference, financial validation, findings integration and report generation in separate, modular components.
 
@@ -171,37 +142,9 @@ These are researched candidates, not technologies used in a completed implementa
 
 ## Research and Design Journey
 
-The project was organized into nine phases. Detailed documentation lives in the [`docs/`](docs/) directory.
-
-```mermaid
-flowchart LR
-    P1["01<br/>Problem"] --> P2["02<br/>Literature"] --> P3["03<br/>Requirements"] --> P4["04<br/>Architecture"] --> P5["05<br/>Data"]
-    P5 --> P6["06<br/>AI/ML"] --> P7["07<br/>Evaluation"] --> P8["08<br/>Deployment"] --> P9["09<br/>Publication"]
-
-    classDef done fill:#dcfce7,stroke:#16a34a,color:#14532d
-    class P1,P2,P3,P4,P5,P6,P7,P8,P9 done
-```
-
-<details>
-<summary><b>Phase details</b></summary>
-
-<br />
-
-| Phase | Research and design area |
-| --- | --- |
-| 01 | Problem Identification & Formulation |
-| 02 | Literature Review & Existing Solutions |
-| 03 | Requirements Engineering |
-| 04 | System Architecture & Technical Design |
-| 05 | Dataset & Data Engineering Strategy |
-| 06 | AI/ML Component Research & Design |
-| 07 | Evaluation & Testing Strategy |
-| 08 | Infrastructure & Deployment Blueprint |
-| 09 | Final Documentation & GitHub Publication |
-
-</details>
-
----
+<p align="center">
+  <img src="assets/journey.svg" alt="Animated nine-phase research and design journey" width="100%" />
+</p>
 
 ## Research Foundation
 
@@ -283,15 +226,9 @@ These are potential application areas, not established customer deployments.
 
 ## Roadmap
 
-```mermaid
-flowchart LR
-    R1["Dataset inspection<br/>and licensing"] --> R2["Baseline OCR and<br/>extraction"] --> R3["Financial<br/>validation engine"] --> R4["Tampering<br/>experiments"] --> R5["Component and<br/>end-to-end evaluation"] --> R6["Web application"] --> R7["Security testing<br/>and deployment"]
-
-    classDef next fill:#ede9fe,stroke:#7c3aed,color:#4c1d95
-    class R1,R2,R3,R4,R5,R6,R7 next
-```
-
----
+<p align="center">
+  <img src="assets/roadmap.svg" alt="Animated future development roadmap" width="100%" />
+</p>
 
 ## About the Author
 
