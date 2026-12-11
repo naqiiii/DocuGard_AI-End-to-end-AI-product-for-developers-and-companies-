@@ -1,0 +1,40 @@
+<svg viewBox="0 0 1060 170" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Future roadmap for DocuGuard AI in seven stages, from dataset inspection to security testing and deployment">
+  <defs>
+    <path id="track" d="M80,60 L980,60"/>
+    <style>
+      .flow { fill: none; stroke: #94a3b8; stroke-width: 2; stroke-dasharray: 6 6; animation: dash 1.2s linear infinite; }
+      @keyframes dash { to { stroke-dashoffset: -24; } }
+      .num { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #ffffff; text-anchor: middle; }
+      .cap { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 12px; fill: #8b949e; text-anchor: middle; }
+      .ring { fill: none; stroke: #7c3aed; stroke-width: 2; }
+    </style>
+  </defs>
+
+  <use href="#track" class="flow"/>
+
+  <g>
+    <circle class="ring" cx="80" cy="60" r="22"><animate attributeName="r" values="22;34" dur="2.8s" begin="0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0" dur="2.8s" begin="0s" repeatCount="indefinite"/></circle>
+    <circle class="ring" cx="230" cy="60" r="22"><animate attributeName="r" values="22;34" dur="2.8s" begin="0.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0" dur="2.8s" begin="0.4s" repeatCount="indefinite"/></circle>
+    <circle class="ring" cx="380" cy="60" r="22"><animate attributeName="r" values="22;34" dur="2.8s" begin="0.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0" dur="2.8s" begin="0.8s" repeatCount="indefinite"/></circle>
+    <circle class="ring" cx="530" cy="60" r="22"><animate attributeName="r" values="22;34" dur="2.8s" begin="1.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0" dur="2.8s" begin="1.2s" repeatCount="indefinite"/></circle>
+    <circle class="ring" cx="680" cy="60" r="22"><animate attributeName="r" values="22;34" dur="2.8s" begin="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0" dur="2.8s" begin="1.6s" repeatCount="indefinite"/></circle>
+    <circle class="ring" cx="830" cy="60" r="22"><animate attributeName="r" values="22;34" dur="2.8s" begin="2.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0" dur="2.8s" begin="2.0s" repeatCount="indefinite"/></circle>
+    <circle class="ring" cx="980" cy="60" r="22"><animate attributeName="r" values="22;34" dur="2.8s" begin="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.9;0" dur="2.8s" begin="2.4s" repeatCount="indefinite"/></circle>
+  </g>
+  <g fill="#7c3aed">
+    <circle cx="80" cy="60" r="22"/><circle cx="230" cy="60" r="22"/><circle cx="380" cy="60" r="22"/>
+    <circle cx="530" cy="60" r="22"/><circle cx="680" cy="60" r="22"/><circle cx="830" cy="60" r="22"/><circle cx="980" cy="60" r="22"/>
+  </g>
+  <text class="num" x="80" y="65">1</text><text class="num" x="230" y="65">2</text><text class="num" x="380" y="65">3</text>
+  <text class="num" x="530" y="65">4</text><text class="num" x="680" y="65">5</text><text class="num" x="830" y="65">6</text><text class="num" x="980" y="65">7</text>
+
+  <text class="cap" x="80" y="108">Dataset inspection</text><text class="cap" x="80" y="124">and licensing</text>
+  <text class="cap" x="230" y="108">Baseline OCR and</text><text class="cap" x="230" y="124">extraction</text>
+  <text class="cap" x="380" y="108">Financial</text><text class="cap" x="380" y="124">validation engine</text>
+  <text class="cap" x="530" y="108">Visual tampering</text><text class="cap" x="530" y="124">experiments</text>
+  <text class="cap" x="680" y="108">Component and</text><text class="cap" x="680" y="124">end-to-end evaluation</text>
+  <text class="cap" x="830" y="108">Web application</text><text class="cap" x="830" y="124">development</text>
+  <text class="cap" x="980" y="108">Security testing</text><text class="cap" x="980" y="124">and deployment</text>
+
+  <circle r="4" fill="#f8fafc" stroke="#475569" stroke-width="1"><animateMotion dur="6s" repeatCount="indefinite"><mpath href="#track"/></animateMotion></circle>
+</svg>
