@@ -113,7 +113,7 @@ DocuGuard AI explores how existing AI/ML research and deterministic validation c
 ## Architecture
 
 <p align="center">
-  <img src="asset2/architecture.svg" alt="Animated DocuGuard AI architecture" width="100%" />
+  <img src="asset2" alt="Animated DocuGuard AI architecture" width="100%" />
 </p>
 
 The proposed system keeps document processing, AI inference, financial validation, findings integration and report generation in separate, modular components.
